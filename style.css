@@ -178,3 +178,8 @@ img {
     font-size: 17px;
     font-weight: bold;
 }
+.right-article {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
