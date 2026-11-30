@@ -118,3 +118,8 @@ img {
     z-index: 1;
     text-align: center;
 }
+.home-page-text h1 {
+    font-size: clamp(40px, 6vw, 75px);
+    font-weight: 900;
+    letter-spacing: 2px;
+}
