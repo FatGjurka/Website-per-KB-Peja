@@ -66,3 +66,12 @@ img {
     align-items: center;
     gap: 35px;
 }
+.nav-menu li a {
+    color: #ffffff;
+    font-size: 13px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+.nav-menu li a:hover {
+    color: #eac52c;
+}
