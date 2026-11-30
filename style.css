@@ -103,3 +103,13 @@ img {
     object-fit: cover;
     opacity: 0.55;
 }
+.home-page::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        to bottom,
+        rgba(0,0,0,0.2),
+        rgba(0,0,0,0.8)
+    );
+}
