@@ -45,3 +45,12 @@ img {
     color: #f3d52e;
     font-weight: bold;
 }
+.nav-bar {
+    width: 100%;
+    min-height: 100px;
+    padding: 15px 7%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+}
