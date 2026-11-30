@@ -75,3 +75,11 @@ img {
 .nav-menu li a:hover {
     color: #eac52c;
 }
+.login-button a {
+    background-color: #eac52c;
+    color: #080808;
+    padding: 10px 23px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: bold;
+}
