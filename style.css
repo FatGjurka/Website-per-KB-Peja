@@ -129,3 +129,12 @@ img {
     color: #eac52c;
     font-weight: bold;
 }
+.article-section {
+    width: 86%;
+    margin: 80px auto;
+}
+.article-section h2 {
+    font-size: 32px;
+    margin-bottom: 30px;
+    text-transform: uppercase;
+}
