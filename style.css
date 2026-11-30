@@ -170,3 +170,11 @@ img {
 .large-card .article-img img {
     height: 390px;
 }
+.small-card .article-img {
+    height: 175px;
+}
+.article-title {
+    padding: 18px;
+    font-size: 17px;
+    font-weight: bold;
+}
