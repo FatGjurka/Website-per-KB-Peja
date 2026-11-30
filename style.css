@@ -21,3 +21,19 @@ img {
     max-width: 100%;
     display: block;
 }
+.larte-pop-up {
+    width: 100%;
+    display: flex;
+    justify-content: flex-end;
+    padding: 18px 8% 0;
+}
+.bileta-njoftim {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    border: 2px solid #e7c52e;
+    border-radius: 30px;
+    padding: 8px 18px;
+    font-size: 12px;
+    font-weight: bold;
+}
