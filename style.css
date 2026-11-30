@@ -149,4 +149,12 @@ img {
     overflow: hidden;
     transition: 0.3s;
 }
+.article-card:hover {
+    transform: translateY(-5px);
+    border-color: #eac52c;
+}
 
+.article-img {
+    width: 100%;
+    overflow: hidden;
+}
