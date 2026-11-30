@@ -54,3 +54,15 @@ img {
     justify-content: space-between;
     gap: 25px;
 }
+.peja-logo img {
+    width: 85px;
+    height: 85px;
+    object-fit: contain;
+}
+
+.nav-menu {
+    list-style: none;
+    display: flex;
+    align-items: center;
+    gap: 35px;
+}
