@@ -83,3 +83,12 @@ img {
     font-size: 13px;
     font-weight: bold;
 }
+.home-page {
+    width: 100%;
+    min-height: 550px;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
