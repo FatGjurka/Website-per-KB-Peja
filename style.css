@@ -138,3 +138,15 @@ img {
     margin-bottom: 30px;
     text-transform: uppercase;
 }
+.article {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr;
+    gap: 25px;
+}
+.article-card {
+    background-color: #151515;
+    border: 1px solid #333;
+    overflow: hidden;
+    transition: 0.3s;
+}
+
