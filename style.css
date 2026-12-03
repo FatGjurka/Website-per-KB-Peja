@@ -183,3 +183,17 @@ img {
     flex-direction: column;
     gap: 20px;
 }
+.derby-tickets {
+    width: 100%;
+    min-height: 300px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 45px 20px;
+}
+.derby-design h1 {
+    font-size: clamp(27px, 4vw, 42px);
+    font-weight: 900;
+    margin-bottom: 12px;
+}
