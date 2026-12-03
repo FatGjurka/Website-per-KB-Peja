@@ -212,3 +212,7 @@ img {
     font-size: 14px;
     transition: 0.3s;
 }
+.buy-button:hover {
+    background-color: #35b80f;
+    transform: scale(1.05);
+}
