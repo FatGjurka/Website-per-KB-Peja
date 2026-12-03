@@ -197,3 +197,18 @@ img {
     font-weight: 900;
     margin-bottom: 12px;
 }
+.derby-design p {
+    font-size: 17px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+.buy-button {
+    display: inline-block;
+    background-color: #48df19;
+    color: #ffffff;
+    padding: 12px 55px;
+    border-radius: 8px;
+    font-weight: bold;
+    font-size: 14px;
+    transition: 0.3s;
+}
