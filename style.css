@@ -216,3 +216,13 @@ img {
     background-color: #35b80f;
     transform: scale(1.05);
 }
+.trophies-section {
+    width: 90%;
+    margin: 20px auto 60px;
+}
+
+.trophies-section img {
+    width: 100%;
+    max-height: 130px;
+    object-fit: cover;
+}
