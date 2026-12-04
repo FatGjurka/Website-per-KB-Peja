@@ -309,3 +309,25 @@ img {
     color: #eac52c;
     font-size: 15px;
 }
+
+.match-tickets {
+    display: flex;
+    gap: 8px;
+}
+
+.ticket-button,
+.vip-ticket-button {
+    background-color: #f3d52e;
+    color: #111111;
+    padding: 10px 13px;
+    border-radius: 7px;
+    font-size: 11px;
+    font-weight: bold;
+    white-space: nowrap;
+    transition: 0.3s;
+}
+
+.ticket-button:hover,
+.vip-ticket-button:hover {
+    background-color: #ffffff;
+}
