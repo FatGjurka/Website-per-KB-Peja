@@ -226,3 +226,26 @@ img {
     max-height: 130px;
     object-fit: cover;
 }
+
+.schedule {
+    width: 86%;
+    margin: 50px auto;
+}
+
+.schedule-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+    gap: 15px;
+}
+
+.schedule-header h2 {
+    font-size: 30px;
+    font-weight: 900;
+}
+
+.timezone {
+    color: #cccccc;
+    font-size: 13px;
+}
