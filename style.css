@@ -249,3 +249,37 @@ img {
     color: #cccccc;
     font-size: 13px;
 }
+
+.match-list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.match-row {
+    width: 100%;
+    min-height: 90px;
+    border: 1px solid #777;
+    border-radius: 7px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 12px;
+    gap: 12px;
+    background-color: #111111;
+}
+
+.match-time {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+    font-size: 12px;
+    font-weight: bold;
+    min-width: 90px;
+}
+
+.league {
+    width: 40px;
+    height: 40px;
+    object-fit: contain;
+}
