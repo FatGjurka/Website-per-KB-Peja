@@ -409,3 +409,14 @@ img {
 .tour-image {
     width: 50%;
 }
+.tour-image img {
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.tour-content {
+    text-align: center;
+    width: 50%;
+}
