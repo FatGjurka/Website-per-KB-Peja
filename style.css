@@ -514,3 +514,16 @@ img {
 .footer-links a:hover {
     color: #eac52c;
 }
+.footer-socials {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 25px;
+}
+
+.footer-socials a {
+    font-size: 23px;
+    font-weight: bold;
+    color: #ffffff;
+    transition: 0.3s;
+}
