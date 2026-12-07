@@ -397,3 +397,15 @@ img {
 .invalid-icon {
     font-size: 25px;
 }
+.tour-section {
+    width: 86%;
+    margin: 70px auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 35px;
+}
+
+.tour-image {
+    width: 50%;
+}
