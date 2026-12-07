@@ -478,3 +478,10 @@ img {
     gap: 30px;
     padding: 15px 15px 45px;
 }
+.footer-club {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    font-size: 17px;
+    font-weight: bold;
+}
