@@ -374,3 +374,19 @@ img {
     font-weight: bold;
     cursor: pointer;
 }
+.accesibility-box {
+    width: 100%;
+    min-height: 65px;
+    background: linear-gradient(90deg, #f3d52e, #ffe986);
+    color: #111111;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    padding: 15px;
+    margin: 35px 0;
+    text-align: center;
+    font-weight: bold;
+    font-size: 14px;
+}
