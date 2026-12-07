@@ -538,3 +538,16 @@ img {
     align-items: center;
     gap: 20px;
 }
+.footer-bottom p {
+    color: #ffffff;
+    font-size: 11px;
+}
+
+.subscribe-box {
+    display: flex;
+    width: 260px;
+    border: 2px solid #eac52c;
+    border-radius: 25px;
+    overflow: hidden;
+    height: 32px;
+}
