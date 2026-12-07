@@ -551,3 +551,13 @@ img {
     overflow: hidden;
     height: 32px;
 }
+.subscribe-box input {
+    width: 70%;
+    min-width: 0;
+    background: transparent;
+    border: none;
+    outline: none;
+    color: #ffffff;
+    padding: 5px 10px;
+    font-size: 10px;
+}
