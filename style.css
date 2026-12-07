@@ -366,3 +366,11 @@ img {
     font-size: 25px;
     margin-bottom: 20px;
 }
+#notifyBTN {
+    background-color: #f3d52e;
+    border: none;
+    border-radius: 20px;
+    padding: 11px 35px;
+    font-weight: bold;
+    cursor: pointer;
+}
