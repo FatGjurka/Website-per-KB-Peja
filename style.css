@@ -530,3 +530,11 @@ img {
 .footer-socials a:hover {
     color: #eac52c;
 }
+.footer-bottom {
+    border-top: 1px solid #333;
+    padding-top: 25px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
