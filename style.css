@@ -466,3 +466,8 @@ img {
     align-items: center;
     gap: 55px;
 }
+.partners-foto img {
+    width: 85px;
+    height: 65px;
+    object-fit: contain;
+}
