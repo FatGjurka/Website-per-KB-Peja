@@ -454,3 +454,15 @@ img {
     gap: 45px;
     padding: 20px 0 55px;
 }
+.partners-titull {
+    font-size: 14px;
+    font-weight: bold;
+    border-right: 2px solid #ffffff;
+    padding-right: 25px;
+}
+
+.partners-foto {
+    display: flex;
+    align-items: center;
+    gap: 55px;
+}
