@@ -339,3 +339,13 @@ img {
     margin: 70px 0;
     flex-wrap: wrap;
 }
+.season-left {
+    width: 40%;
+    position: relative;
+}
+
+.season-left img {
+    width: 100%;
+    height: 130px;
+    object-fit: cover;
+}
