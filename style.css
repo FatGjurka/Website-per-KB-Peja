@@ -471,3 +471,10 @@ img {
     height: 65px;
     object-fit: contain;
 }
+.footer-middle {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+    padding: 15px 15px 45px;
+}
