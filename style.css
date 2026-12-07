@@ -527,3 +527,6 @@ img {
     color: #ffffff;
     transition: 0.3s;
 }
+.footer-socials a:hover {
+    color: #eac52c;
+}
