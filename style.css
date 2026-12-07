@@ -420,3 +420,13 @@ img {
     text-align: center;
     width: 50%;
 }
+.tour-content h2 {
+    color: #eac52c;
+    font-size: 30px;
+    margin-bottom: 12px;
+}
+
+.tour-content p {
+    font-size: 14px;
+    margin-bottom: 20px;
+}
