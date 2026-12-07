@@ -390,3 +390,10 @@ img {
     font-weight: bold;
     font-size: 14px;
 }
+.accesibility-box a {
+    cursor: pointer;
+}
+
+.invalid-icon {
+    font-size: 25px;
+}
