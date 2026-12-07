@@ -358,3 +358,11 @@ img {
     font-weight: bold;
     font-size: 22px;
 }
+.new-season {
+    text-align: center;
+}
+
+.new-season h3 {
+    font-size: 25px;
+    margin-bottom: 20px;
+}
