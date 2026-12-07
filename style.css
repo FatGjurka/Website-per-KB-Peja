@@ -349,3 +349,12 @@ img {
     height: 130px;
     object-fit: cover;
 }
+.season-left span {
+    position: absolute;
+    top: 50%;
+    left: 30%;
+    transform: translateY(-50%);
+    color: #111;
+    font-weight: bold;
+    font-size: 22px;
+}
