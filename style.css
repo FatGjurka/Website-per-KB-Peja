@@ -331,3 +331,11 @@ img {
 .vip-ticket-button:hover {
     background-color: #ffffff;
 }
+.next-season {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+    margin: 70px 0;
+    flex-wrap: wrap;
+}
