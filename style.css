@@ -868,3 +868,14 @@ img {
 .forgot-password:hover {
     text-decoration: underline;
 }
+.terms-agreement {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    color: #cccccc;
+    font-size: 12px;
+}
+
+.terms-agreement input {
+    accent-color: #eac52c;
+}
