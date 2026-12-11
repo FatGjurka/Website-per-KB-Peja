@@ -683,3 +683,23 @@ img {
         justify-content: center;
         flex-wrap: wrap;
     }
+
+    .partners-foto img {
+        width: 65px;
+    }
+
+    .footer-links {
+        gap: 14px;
+    }
+
+    .footer-bottom {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .subscribe-box {
+        width: 100%;
+        max-width: 280px;
+    }
+
+}
