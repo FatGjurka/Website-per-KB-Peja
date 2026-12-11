@@ -879,3 +879,20 @@ img {
 .terms-agreement input {
     accent-color: #eac52c;
 }
+.auth-button {
+    width: 100%;
+    padding: 14px;
+    border: none;
+    border-radius: 7px;
+    background-color: #eac52c;
+    color: #080808;
+    font-size: 13px;
+    font-weight: 900;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.auth-button:hover {
+    background-color: #ffffff;
+    transform: translateY(-2px);
+}
