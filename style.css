@@ -652,3 +652,34 @@ img {
         width: 100%;
         justify-content: center;
     }
+
+    .next-season {
+        flex-direction: column;
+    }
+
+    .season-left,
+    .tour-image,
+    .tour-content {
+        width: 100%;
+    }
+
+    .tour-section {
+        flex-direction: column;
+    }
+
+    .footer-partners {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .partners-titull {
+        border-right: none;
+        border-bottom: 1px solid white;
+        padding: 0 0 12px;
+    }
+
+    .partners-foto {
+        gap: 20px;
+        justify-content: center;
+        flex-wrap: wrap;
+    }
