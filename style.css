@@ -843,3 +843,17 @@ img {
 .form-group input::placeholder {
     color: #777777;
 }
+.form-options {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    font-size: 11px;
+}
+
+.remember-me {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    color: #cccccc;
+}
