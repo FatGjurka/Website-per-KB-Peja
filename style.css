@@ -731,3 +731,23 @@ img {
     }
 
 }
+.auth-page {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    background: #080808;
+    color: #ffffff;
+}
+.auth-header {
+    width: 100%;
+    padding: 15px 7%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.auth-logo img {
+    width: 75px;
+    height: 75px;
+    object-fit: contain;
+}
