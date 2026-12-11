@@ -835,3 +835,11 @@ img {
     font-size: 13px;
     transition: 0.3s;
 }
+.form-group input:focus {
+    border-color: #eac52c;
+    box-shadow: 0 0 7px rgba(234, 197, 44, 0.2);
+}
+
+.form-group input::placeholder {
+    color: #777777;
+}
