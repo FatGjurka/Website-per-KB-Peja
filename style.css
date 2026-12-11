@@ -717,3 +717,17 @@ img {
     .derby-design h1 {
         font-size: 25px;
     }
+
+    .schedule-header h2 {
+        font-size: 24px;
+    }
+
+    .match-tickets {
+        flex-direction: column;
+    }
+
+    .site-footer {
+        padding: 25px 15px;
+    }
+
+}
