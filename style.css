@@ -857,3 +857,14 @@ img {
     gap: 7px;
     color: #cccccc;
 }
+.remember-me input {
+    accent-color: #eac52c;
+}
+
+.forgot-password {
+    color: #eac52c;
+}
+
+.forgot-password:hover {
+    text-decoration: underline;
+}
