@@ -917,3 +917,13 @@ img {
 .auth-switch a:hover {
     text-decoration: underline;
 }
+.auth-footer {
+    padding: 20px;
+    text-align: center;
+    border-top: 1px solid #333333;
+}
+
+.auth-footer p {
+    color: #999999;
+    font-size: 11px;
+}
