@@ -807,3 +807,14 @@ img {
     color: #bbbbbb;
     font-size: 13px;
 }
+.auth-form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+}
