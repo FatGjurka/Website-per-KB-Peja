@@ -908,3 +908,12 @@ img {
     font-size: 12px;
     margin-bottom: 10px;
 }
+.auth-switch a {
+    color: #eac52c;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.auth-switch a:hover {
+    text-decoration: underline;
+}
