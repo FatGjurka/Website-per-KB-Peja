@@ -896,3 +896,15 @@ img {
     background-color: #ffffff;
     transform: translateY(-2px);
 }
+.auth-switch {
+    margin-top: 25px;
+    text-align: center;
+    border-top: 1px solid #333333;
+    padding-top: 20px;
+}
+
+.auth-switch p {
+    color: #bbbbbb;
+    font-size: 12px;
+    margin-bottom: 10px;
+}
