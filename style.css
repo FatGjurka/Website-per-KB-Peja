@@ -818,3 +818,20 @@ img {
     flex-direction: column;
     gap: 9px;
 }
+.form-group label {
+    color: #eac52c;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 13px 15px;
+    background-color: #080808;
+    border: 1px solid #444444;
+    border-radius: 7px;
+    color: #ffffff;
+    outline: none;
+    font-size: 13px;
+    transition: 0.3s;
+}
