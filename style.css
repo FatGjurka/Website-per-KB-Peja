@@ -927,3 +927,22 @@ img {
     color: #999999;
     font-size: 11px;
 }
+@media (max-width: 500px) {
+
+    .auth-header {
+        padding: 10px 5%;
+    }
+
+    .auth-box {
+        padding: 25px 20px;
+    }
+
+    .auth-logo-title h1 {
+        font-size: 22px;
+    }
+
+    .form-options {
+        flex-wrap: wrap;
+    }
+
+}
