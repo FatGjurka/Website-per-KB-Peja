@@ -611,3 +611,44 @@ img {
         flex-direction: column;
         padding: 20px;
     }
+
+    .nav-menu {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 18px;
+    }
+
+    .login-button {
+        display: none;
+    }
+
+    .home-page {
+        min-height: 400px;
+    }
+
+    .articles {
+        grid-template-columns: 1fr;
+    }
+
+    .large-card .article-img {
+        height: 260px;
+    }
+
+    .schedule-header {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .match-row {
+        justify-content: center;
+        text-align: center;
+    }
+
+    .match-teams {
+        flex-wrap: wrap;
+    }
+
+    .match-tickets {
+        width: 100%;
+        justify-content: center;
+    }
