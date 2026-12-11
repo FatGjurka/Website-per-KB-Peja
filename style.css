@@ -574,3 +574,40 @@ img {
     font-weight: bold;
     cursor: pointer;
 }
+
+@media (max-width: 1000px) {
+
+    .nav-menu {
+        gap: 15px;
+    }
+
+    .nav-menu li a {
+        font-size: 11px;
+    }
+
+    .match-row {
+        flex-wrap: wrap;
+    }
+
+    .footer-middle {
+        flex-direction: column;
+    }
+
+}
+
+@media (max-width: 700px) {
+
+    .larte-pop-up {
+        justify-content: center;
+        padding: 15px 10px;
+    }
+
+    .bileta-njoftim {
+        font-size: 10px;
+        gap: 10px;
+    }
+
+    .nav-bar {
+        flex-direction: column;
+        padding: 20px;
+    }
