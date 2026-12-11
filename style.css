@@ -765,3 +765,23 @@ img {
     background: #eac52c;
     color: #080808;
 }
+.auth-container {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 20px;
+}
+.auth-box {
+    width: 100%;
+    max-width: 440px;
+    padding: 40px;
+    background-color: #111111;
+    border: 1px solid #eac52c;
+    border-radius: 15px;
+    box-shadow: 0 0 25px rgba(234, 197, 44, 0.08);
+}
+
+.register-box {
+    max-width: 480px;
+}
