@@ -796,3 +796,14 @@ img {
     object-fit: contain;
     margin: 0 auto 15px;
 }
+.auth-logo-title h1 {
+    font-size: 26px;
+    font-weight: 900;
+    color: #eac52c;
+    margin-bottom: 10px;
+}
+
+.auth-logo-title p {
+    color: #bbbbbb;
+    font-size: 13px;
+}
