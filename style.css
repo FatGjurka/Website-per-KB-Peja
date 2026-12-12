@@ -1017,9 +1017,11 @@ img {
 }
 
 .titulli-section{
-    font-size: clamp(1.4rem, 2.5vw, 2rem);
-    font-weight: 500;
+    font-size: clamp(1.6rem, 3vw, 2.3rem);
+    font-weight: 800;
     margin-bottom: 36px;
+    letter-spacing: 0.4px;
+    color: #ffffff;
 }
 
 .block{
@@ -1034,21 +1036,26 @@ img {
     border: 1px solid var(--border-subtle);
     border-radius: 18px;
     overflow: hidden;
+    transition: border-color 0.3s ease;
 }
 
-.card-card--reverse{
+.card:hover{
+    border-color: var(--primary-gold);
+}
+
+.card-reverse{
     flex-direction: row-reverse;
 }
 
 .info{
-    flex: 0 0 34%;
-    padding: 32px;
+    flex: 0 0 36%;
+    padding: 36px 28px;
     display: flex;
     flex-direction: column;
     justify-content: center;
     align-items: center;
     text-align: center;
-    gap: 12px;
+    gap: 14px;
 }
 
 .name{
