@@ -734,6 +734,7 @@ img {
     #080808;
     color: #ffffff;
 }
+.login-header,
 .auth-header {
     width: 100%;
     padding: 18px 7%;
@@ -826,8 +827,15 @@ img {
 }
 
 .form-group input {
+    width: 100%;
     padding: 13px 15px;
+    background-color: #080808;
+    border: 1px solid #444444;
     border-radius: 9px;
+    color: #ffffff;
+    outline: none;
+    font-size: 13px;
+    transition: 0.3s;
 }
 .form-group input:focus {
     border-color: #eac52c;
@@ -874,8 +882,17 @@ img {
     accent-color: #eac52c;
 }
 .auth-button {
+    width: 100%;
+    padding: 14px;
+    border: none;
     border-radius: 9px;
+    background-color: #eac52c;
+    color: #080808;
     letter-spacing: 0.6px;
+    font-size: 13px;
+    font-weight: 900;
+    cursor: pointer;
+    transition: 0.3s;
 }
 
 .auth-button:hover {
