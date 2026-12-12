@@ -158,19 +158,22 @@ img {
 }
 .large-card .article-img img {
     height: 390px;
+    object-fit: cover;
+    object-position: center 15%;
 }
 .small-card .article-img {
-    height: 175px;
+    height: 160px;
+    background-color: #090909;
 }
 .article-title {
     padding: 18px;
     font-size: 17px;
     font-weight: bold;
 }
-.right-article {
+.right-articles {
     display: flex;
     flex-direction: column;
-    gap: 20px;
+    gap: 25px;
 }
 .derby-tickets {
     width: 100%;
@@ -804,7 +807,18 @@ img {
     gap: 14px;
 }
 
+.register-box .form-group {
+    gap: 6px;
+}
 
+.register-box .form-group input {
+    padding: 11px 14px;
+}
+
+.register-box .auth-switch {
+    margin-top: 18px;
+    padding-top: 16px;
+}
 
 .auth-logo-title {
     text-align: center;
