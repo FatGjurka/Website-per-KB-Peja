@@ -1,7 +1,12 @@
 * {
     margin: 0;
     padding: 0;
-    box-sizing: 0;
+    box-sizing: border-box;
+}
+:root {
+    --bg-surface: #111111;
+    --border-subtle: #444444;
+    --primary-gold: #eac52c;
 }
 
 html {
@@ -956,6 +961,6 @@ img {
     overflow: hidden;
 }
 
-.card-card--reverse{
+.card-reverse{
     flex-direction: row-reverse;
 }

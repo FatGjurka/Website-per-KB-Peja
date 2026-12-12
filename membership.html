@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>KB Peja</title>
+    <title>KB Peja | Membership |</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -15,28 +15,28 @@
     </div>
     <header class="nav-bar">
         <div class="peja-logo">
-            <img src="images/pejafoto.webp" alt="KB Peja Foto"> 
+            <a><img href="index.html" src="images/pejafoto.webp" alt="KB Peja Foto"> </a> 
         </div>
         <ul class="nav-menu">
             <li><a href="tickets.html">TICKETS</a></li>
-            <li><a href="">SHOP</a></li>
+            <li><a href="#">SHOP</a></li>
             <li><a href="membership.html">MEMBERSHIP</a></li>
             <li><a href="">FIRST TEAM</a></li>
-            <li><a href="">LOG IN</a></li>
-            <li><a href="">REGISTER</a></li>
+            <li><a href="login.html">LOG IN</a></li>
+            <li><a href="register.html">REGISTER</a></li>
         </ul>
         <div class="login-button">
-            <a href="" id="logInButton">Log In</a>
+            <a href="login.html" id="logInButton">Log In</a>
         </div>
     </header>
     <section class="membership-section">
         <h1 class="titulli-section">Shqiponjat, more than a membership</h1>
         <article class="block">
             <div class="card">
-                <div class="info">
-                    <h2 class="name">Freemium</h2>
-                    <span class="price">Free</span>
-                </div>
+               <div class="actions">
+    <a href="#" class="btn btn-primar">More info</a>
+    <a href="register.html" class="btn btn-sekondar">Join now</a>
+</div>
                 <div class="media">
                     <img src="images/freemium.webp" alt="Freemium Foto">
                 </div>
@@ -50,7 +50,7 @@
             <div class="card card-reverse">
                 <div class="info">
                     <h2 class="name">Premium</h2>
-                    <p class="subtitle">A globan fan membership</p>
+                    <p class="subtitle">A global fan membership</p>
                     <span class="price">20€ per year</span>
                 </div>
                 <div class="media">
@@ -62,7 +62,7 @@
                 <a href="#" class="btn btn-sekondar">Buy now</a>
             </div>
         </article>
-        <article>
+        <article class="block">
             <div class="card">
                 <div class="info">
                     <h2 class="name">Members</h2>
@@ -72,29 +72,39 @@
                     <img src="images/global.jpg" alt="Members foto" />
                 </div>
             </div>
-            <div class="tier-actions">
+            <div class="actions">
                 <a href="#" class="btn btn-primar">More info</a>
                 <a href="#" class="btn btn-sekondar">Become a member</a>
             </div>
         </article>
     </section>
     <footer class="site-footer">
-        <div class="footer-partners">
-            <span class="partners-titull">MAIN PARTNERS</span>
-            <div class="partners-foto">
-                <img src="images/burger.png" alt="Burger King">
-                <img src="images/nona.png" alt="Nona">
-                <img src="images/birra.png" alt="Birra Peja">
-            </div>
+
+    <div class="footer-tour">
+        <h2>KARAGAQI TOUR</h2>
+        <p>Discover all the available visits to the Karagaqi court</p>
+        <a href="#" class="tour-buy-now">BUY NOW</a>
+    </div>
+
+    <div class="footer-partners">
+        <span class="partners-titull">MAIN PARTNERS</span>
+
+        <div class="partners-foto">
+            <img src="images/burger.png" alt="Burger King">
+            <img src="images/nona.png" alt="Nona">
+            <img src="images/birra.png" alt="Birra Peja">
         </div>
-        <div class="footer-bottom">
-            <p>Copyright KB Peja Official Website of KB Peja</p>
-            <div class="subscribe-box">
-                <input type="email" placeholder="address@email.com">
-                <button type="button">SUBSCRIBE</button>
-            </div>
+    </div>
+
+    <div class="footer-middle">
+
+        <div class="footer-club">
+            <img src="images/pejafoto.webp" alt="KB Peja Logo">
+            <span>KB PEJA</span>
         </div>
+
         <div class="footer-navigation">
+
             <div class="footer-links">
                 <a href="#">Legal Terms</a>
                 <a href="#">Privacy Policy</a>
@@ -102,6 +112,7 @@
                 <a href="#">Contact Us</a>
                 <a href="#">Support/FAQs</a>
             </div>
+
             <div class="footer-socials">
                 <a href="#" aria-label="X">𝕏</a>
                 <a href="#" aria-label="YouTube">▶</a>
@@ -109,33 +120,27 @@
                 <a href="#" aria-label="TikTok">♪</a>
                 <a href="#" aria-label="Facebook">f</a>
             </div>
+
         </div>
-        <div class="footer-links">
-            <h3>QUICK LINKS</h3>
-            <a href="index.html">HOME</a>
-            <a href="tickets.html">TICKETS</a>
-            <a href="#">SHOP</a>
-            <a href="#">FIRST TEAM</a>
-        </div>
-        <div class="footer-newsletter">
-            <h3>STAY CONNECTED</h3>
-            <p>Subscribe to receive the latest news from KB Peja.</p>
-            <form class="subscribe-box">
-                <input
-                    type="email"
-                    placeholder="address@email.com"
-                    aria-label="Email address"
-                    required
-                >
-                <button type="submit">SUBSCRIBE</button>
-            </form>
-        </div>
-        <div class="footer-bottom">
-        <p>
-            © 2026 KB Peja. All Rights Reserved.
-        </p>
-        <p>Made with passion for KB Peja.</p>
-        </div>
-    </footer>
+
+    </div>
+
+    <div class="footer-bottom">
+
+        <p>© 2026 KB Peja Official Website of KB Peja</p>
+
+        <form class="subscribe-box">
+            <input
+                type="email"
+                placeholder="address@email.com"
+                aria-label="Email address"
+                required
+            >
+            <button type="submit">SUBSCRIBE</button>
+        </form>
+
+    </div>
+
+</footer>
 </body>
 </html>
