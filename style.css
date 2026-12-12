@@ -460,12 +460,12 @@ img {
 }
 .partners-foto img {
     width: auto;
-    height: 100px;
+    height: 95px;
     object-fit: contain;
 }
 
 .partners-foto img.nona-logo{
-    height: 75px;
+    transform: scale(2.4);
 }
 .footer-middle {
     display: flex;
