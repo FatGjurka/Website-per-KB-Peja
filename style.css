@@ -525,6 +525,7 @@ img {
 }
 .footer-socials a:hover {
     color: #eac52c;
+    transform: translateY(-2px);
 }
 .footer-bottom {
     border-top: 1px solid #333;
