@@ -30,6 +30,10 @@ document.addEventListener("DOMContentLoaded", ()=>{
 
         registerForm.addEventListener("submit",(e)=>{
             e.preventDefault();
+
+            const fullname = fullnameInput.value.trim();
+            const email = registerEmailInput.value.trim().toLowerCase();
+            const username = usernameInput ? usernameInput.value.trim() : "";
         })
 
     }
