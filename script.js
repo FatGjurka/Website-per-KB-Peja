@@ -7,6 +7,8 @@ document.addEventListener("DOMContentLoaded", ()=>{
             box.style.marginTop="12px";
             box.style.fontSize="0.9rem";
             box.style.textAlign="center";
+            const submitBtn = form.querySelector(".auth-button");
+            form.insertBefore(box, submitBtn);
         }
     }
 })
