@@ -1,5 +1,12 @@
 document.addEventListener("DOMContentLoaded", ()=>{
     function setAuthMessage(form, message, isError=true){
         let box = form.querySelector(".auth-feedback");
+        if(!box){
+            box=document.createElement("p");
+            box.className = "auth-feedback";
+            box.style.marginTop="12px";
+            box.style.fontSize="0.9rem";
+            box.style.textAlign="center";
+        }
     }
 })
