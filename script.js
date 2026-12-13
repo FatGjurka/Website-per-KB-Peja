@@ -17,4 +17,8 @@ document.addEventListener("DOMContentLoaded", ()=>{
     function isValidEmail(value){
         return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(value);
     }
+
+    const fullnameInput = document.getElementById("fullname");
+    const registerEmailInput = document.getElementById("register-email");
+    const usernameInput = document.getElementById("username");
 })
