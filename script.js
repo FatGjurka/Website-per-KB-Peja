@@ -28,5 +28,9 @@ document.addEventListener("DOMContentLoaded", ()=>{
         const registerForm = fullnameInput.closest("form");
         const termsCheckBox = registerForm.querySelector('input[name="terms"]');
 
+        registerForm.addEventListener("submit",(e)=>{
+            e.preventDefault();
+        })
+
     }
 })
