@@ -12,4 +12,8 @@ document.addEventListener("DOMContentLoaded",()=>{
             return [];
         }
     }
+
+    function saveUsers(users){
+        localStorage.setItem(USERS_KEY, JSON.stringify(users));
+    }
 })
