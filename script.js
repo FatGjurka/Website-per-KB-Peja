@@ -4,4 +4,12 @@ document.addEventListener("DOMContentLoaded",()=>{
     const LOCKOUT_KEY="kbPejaLoginLockout";
     const MAX_ATTEMPTS=3;
     const LOCKOUT_SECONDS=30;
+
+    function getUsers(){
+        try{
+            return JSON.parse(localStorage.getItem(USERS_KEY)) || [];
+        } catch{
+            return [];
+        }
+    }
 })
