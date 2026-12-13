@@ -16,4 +16,8 @@ document.addEventListener("DOMContentLoaded",()=>{
     function saveUsers(users){
         localStorage.setItem(USERS_KEY, JSON.stringify(users));
     }
+
+    function isValidEmail(value){
+        return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(value);
+    }
 })
