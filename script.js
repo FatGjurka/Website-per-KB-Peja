@@ -13,4 +13,8 @@ document.addEventListener("DOMContentLoaded", ()=>{
         box.textContent = message;
         box.style.color = isError ? "#ff5c5c" : "#f5c400";
     }
+
+    function isValidEmail(value){
+        return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(value);
+    }
 })
