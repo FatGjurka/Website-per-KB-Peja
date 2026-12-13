@@ -10,5 +10,7 @@ document.addEventListener("DOMContentLoaded", ()=>{
             const submitBtn = form.querySelector(".auth-button");
             form.insertBefore(box, submitBtn);
         }
+        box.textContent = message;
+        box.style.color = isError ? "#ff5c5c" : "#f5c400";
     }
 })
