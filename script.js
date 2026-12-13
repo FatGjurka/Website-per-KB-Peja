@@ -23,4 +23,9 @@ document.addEventListener("DOMContentLoaded", ()=>{
     const usernameInput = document.getElementById("username");
     const registerPasswordInput = document.getElementById("register-password");
     const confirmPasswordInput = document.getElementById("confirm-password");
+
+    if(fullnameInput && registerEmailInput && registerPasswordInput && confirmPasswordInput){
+        const registerForm = fullnameInput.closest("form");
+        
+    }
 })
