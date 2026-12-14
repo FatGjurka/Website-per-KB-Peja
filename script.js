@@ -36,5 +36,9 @@ document.addEventListener("DOMContentLoaded", ()=>{
             const username = usernameInput ? usernameInput.value.trim() : "";
             const password = registerPasswordInput.value;
             const confirmPassword = confirmPasswordInput.value;
+
+            if (fullname.length < 3) {
+                return setAuthMessage(registerForm, "Full name must be at least 3 characters.");
+            }
         })
     }
