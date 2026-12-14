@@ -46,6 +46,9 @@ document.addEventListener("DOMContentLoaded", ()=>{
             if (username && !/^[a-zA-Z0-9._-]{3,20}$/.test(username)) {
                 return setAuthMessage(registerForm, "Username must be 3–20 characters (letters, numbers, ., _, - only).");
             }
+            if (password.length < 8 || !/[A-Z]/.test(password) || !/[0-9]/.test(password)) {
+                return setAuthMessage(registerForm,"Password must be 8+ characters with at least 1 uppercase letter and 1 number.");
+            }
 
 
         })
