@@ -147,3 +147,20 @@ document.addEventListener("DOMContentLoaded", ()=>{
       }, 1000);
     });
   }
+  const activeSession =
+    JSON.parse(localStorage.getItem("kbPejaSession")) ||
+    JSON.parse(sessionStorage.getItem("kbPejaSession"));
+  const loginButton = document.getElementById("loginButton");
+
+  if (activeSession && loginButton) {
+    const displayName = activeSession.username || activeSession.fullname.split(" ")[0];
+    loginButton.textContent = `${displayName} (Log Out)`;
+    loginButton.href = "#";
+    loginButton.addEventListener("click", (e) => {
+      e.preventDefault();
+      localStorage.removeItem("kbPejaSession");
+      sessionStorage.removeItem("kbPejaSession");
+      window.location.reload();
+    });
+  }
+});
