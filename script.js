@@ -75,3 +75,6 @@ document.addEventListener("DOMContentLoaded", ()=>{
             }, 1100);
         });
     }
+
+    const loginEmailInput=document.getElementById("email");
+    
