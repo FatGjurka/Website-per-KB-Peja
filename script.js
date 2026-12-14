@@ -64,6 +64,9 @@ document.addEventListener("DOMContentLoaded", ()=>{
                 return setAuthMessage(registerForm, "That username is already taken.");
             }
 
+            users.push({ fullname, email, username, password });
+            localStorage.setItem("kbPejaUsers", JSON.stringify(users));
+
 
         })
     }
