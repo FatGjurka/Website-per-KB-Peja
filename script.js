@@ -110,3 +110,12 @@ document.addEventListener("DOMContentLoaded", ()=>{
           "Too many failed login attempts. Refresh the page to try again."
         );
       }
+       const email = loginEmailInput.value.trim().toLowerCase();
+      const password = loginPasswordInput.value;
+
+      if (!isValidEmail(email) || !password) {
+        return setAuthMessage(loginForm, "Please enter a valid email and password.");
+      }
+
+      const users = JSON.parse(localStorage.getItem("kbPejaUsers")) || [];
+      const user = users.find((u) => u.email === email && u.password === password);
