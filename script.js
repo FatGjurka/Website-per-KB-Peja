@@ -81,5 +81,6 @@ document.addEventListener("DOMContentLoaded", ()=>{
 
     if(loginEmailInput && loginPasswordInput && !fullnameInput){
         const loginForm = loginEmailInput.closest("form");
+        const rememberCheckBox = loginForm.querySelector('input[name="remember"]');
     }
 
