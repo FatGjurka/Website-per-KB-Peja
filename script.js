@@ -55,6 +55,11 @@ document.addEventListener("DOMContentLoaded", ()=>{
             if (termsCheckbox && !termsCheckbox.checked) {
                 return setAuthMessage(registerForm, "You must agree to the Terms and Conditions.");
             }
+            const users = JSON.parse(localStorage.getItem("kbPejaUsers")) || [];
+
+            if (users.some((u) => u.email === email)) {
+                return setAuthMessage(registerForm, "An account with this email already exists.");
+            }
 
 
         })
