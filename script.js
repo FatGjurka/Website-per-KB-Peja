@@ -33,5 +33,8 @@ document.addEventListener("DOMContentLoaded", ()=>{
 
             const fullname = fullnameInput.value.trim();
             const email = registerEmailInput.value.trim().toLowerCase();
+            const username = usernameInput ? usernameInput.value.trim() : "";
+            const password = registerPasswordInput.value;
+            const confirmPassword = confirmPasswordInput.value;
         })
     }
