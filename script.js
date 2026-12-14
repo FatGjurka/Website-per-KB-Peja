@@ -101,3 +101,12 @@ document.addEventListener("DOMContentLoaded", ()=>{
         );
       });
     }
+      loginForm.addEventListener("submit", (e) => {
+      e.preventDefault();
+
+      if (failedAttempts >= 3) {
+        return setAuthMessage(
+          loginForm,
+          "Too many failed login attempts. Refresh the page to try again."
+        );
+      }
