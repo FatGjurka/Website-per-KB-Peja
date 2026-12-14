@@ -40,5 +40,9 @@ document.addEventListener("DOMContentLoaded", ()=>{
             if (fullname.length < 3) {
                 return setAuthMessage(registerForm, "Full name must be at least 3 characters.");
             }
+            if (!isValidEmail(email)) {
+                return setAuthMessage(registerForm, "Please enter a valid email address.");
+            }
+
         })
     }
