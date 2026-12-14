@@ -61,6 +61,8 @@ document.addEventListener("DOMContentLoaded", ()=>{
             if(termsCheckBox && !termsCheckBox.checked){
                 return setAuthMessage(registerForm, "You must agree to the Terms and Conditions.");
             }
+            
+            const users = JSON.parse(localStorage.getItem("kbPejaUsers")) || [];
         })
 
     }
