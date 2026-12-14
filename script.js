@@ -76,5 +76,6 @@ document.addEventListener("DOMContentLoaded", ()=>{
         });
     }
 
-    const loginEmailInput=document.getElementById("email");
-    
+    const loginEmailInput = document.getElementById("email");
+    const loginPasswordInput = document.getElementById("password");
+
