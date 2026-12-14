@@ -119,3 +119,17 @@ document.addEventListener("DOMContentLoaded", ()=>{
 
       const users = JSON.parse(localStorage.getItem("kbPejaUsers")) || [];
       const user = users.find((u) => u.email === email && u.password === password);
+        if (!user) {
+        failedAttempts++;
+        const left = 3 - failedAttempts;
+        return setAuthMessage(
+          loginForm,
+          `Invalid email or password. ${left} attempt(s) remaining.`
+        );
+      }
+
+      const sessionData = {
+        fullname: user.fullname,
+        username: user.username,
+        email: user.email
+      };
