@@ -83,5 +83,6 @@ document.addEventListener("DOMContentLoaded", ()=>{
         const loginForm = loginEmailInput.closest("form");
         const rememberCheckBox = loginForm.querySelector('input[name="remember"]');
         const forgotLink = loginForm.querySelector(".forgot-password");
+        let failedAttwempts = 0;
     }
 
