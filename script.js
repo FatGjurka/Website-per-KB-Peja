@@ -52,7 +52,7 @@ document.addEventListener("DOMContentLoaded", ()=>{
             if (password !== confirmPassword) {
                 return setAuthMessage(registerForm, "Passwords do not match.");
             }
-            if (termsCheckbox && !termsCheckbox.checked) {
+            if (termsCheckBox && !termsCheckbox.checked) {
                 return setAuthMessage(registerForm, "You must agree to the Terms and Conditions.");
             }
             const users = JSON.parse(localStorage.getItem("kbPejaUsers")) || [];
