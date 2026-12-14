@@ -58,6 +58,9 @@ document.addEventListener("DOMContentLoaded", ()=>{
             if(password != confirmPassword){
                 return setAuthMessage(registerForm, "Passwords do not match");
             }
+            if(termsCheckBox && !termsCheckBox.checked){
+                return setAuthMessage(registerForm, "You must agree to the Terms and Conditions.");
+            }
         })
 
     }
