@@ -73,6 +73,7 @@ document.addEventListener("DOMContentLoaded", ()=>{
             }
 
             users.push({fullname, email, username, password });
+            localStorage.setItem("kbPejaUsers", JSON.stringify(users));
         })
 
     }
