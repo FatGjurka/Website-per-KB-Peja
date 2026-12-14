@@ -60,6 +60,9 @@ document.addEventListener("DOMContentLoaded", ()=>{
             if (users.some((u) => u.email === email)) {
                 return setAuthMessage(registerForm, "An account with this email already exists.");
             }
+            if (username && users.some((u) => u.username && u.username.toLowerCase() === username.toLowerCase())) {
+                return setAuthMessage(registerForm, "That username is already taken.");
+            }
 
 
         })
