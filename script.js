@@ -150,13 +150,13 @@ document.addEventListener("DOMContentLoaded", ()=>{
   const activeSession =
     JSON.parse(localStorage.getItem("kbPejaSession")) ||
     JSON.parse(sessionStorage.getItem("kbPejaSession"));
-  const loginButton = document.getElementById("loginButton");
+  const logInButton = document.getElementById("logInButton");
 
-  if (activeSession && loginButton) {
+  if (activeSession && logInButton) {
     const displayName = activeSession.username || activeSession.fullname.split(" ")[0];
-    loginButton.textContent = `${displayName} (Log Out)`;
-    loginButton.href = "#";
-    loginButton.addEventListener("click", (e) => {
+    logInButton.textContent = `${displayName} (Log Out)`;
+    logInButton.href = "#";
+    logInButton.addEventListener("click", (e) => {
       e.preventDefault();
       localStorage.removeItem("kbPejaSession");
       sessionStorage.removeItem("kbPejaSession");
