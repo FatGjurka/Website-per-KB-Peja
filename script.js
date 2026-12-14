@@ -71,6 +71,8 @@ document.addEventListener("DOMContentLoaded", ()=>{
             if(username && users.some((u) => u.username && u.username.toLowerCase() === username.toLowerCase())){
                 return setAuthMessage(registerForm,"That username is already taken.");
             }
+
+            users.push({fullname, email, username, password });
         })
 
     }
