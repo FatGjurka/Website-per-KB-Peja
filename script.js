@@ -44,16 +44,10 @@ document.addEventListener("DOMContentLoaded", ()=>{
                 return setAuthMessage(registerForm, "Please enter a valid email address.");
             }
             if(username && !/^[a-zA-Z0-9._-]{3,20}$/.test(username)){
-                return setAuthMessage(
-                    registerForm,
-                    "Username must be 3-20 characters (letters, numbers, .,_, -only)."
-                );
+                return setAuthMessage(registerForm, "Username must be 3-20 characters (letters, numbers, .,_, -only).");
             }
             if(password.length<8 || !/[A-Z]/.test(password) || !/[0-9]/.test(password)){
-                return setAuthMessage(
-                    registerForm,
-                    "Password must be 8+ characters with at least 1 uppercase letter and 1 number."
-                );
+                return setAuthMessage(registerForm, "Password must be 8+ characters with at least 1 uppercase letter and 1 number.");
             }
             if(password != confirmPassword){
                 return setAuthMessage(registerForm, "Passwords do not match");
@@ -81,4 +75,3 @@ document.addEventListener("DOMContentLoaded", ()=>{
             }, 1100);
         });
     }
-})
