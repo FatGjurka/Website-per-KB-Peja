@@ -75,7 +75,10 @@ document.addEventListener("DOMContentLoaded", ()=>{
             users.push({fullname, email, username, password });
             localStorage.setItem("kbPejaUsers", JSON.stringify(users));
             setAuthMessage(registerForm, "Account created! Redirecting to login...", false);
-        })
 
+            setTimeout(()=>{
+                window.location.href = "login.html";
+            }, 1100);
+        });
     }
 })
