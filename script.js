@@ -21,3 +21,5 @@ document.addEventListener("DOMContentLoaded", ()=>{
     const fullnameInput = document.getElementById("fullname");
     const registerEmailInput = document.getElementById("register-email");
     const usernameInput = document.getElementById("username");
+    const registerPasswordInput = document.getElementById("register-password");
+    const confirmPasswordInput = document.getElementById("confirm-password");
