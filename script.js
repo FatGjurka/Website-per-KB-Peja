@@ -79,3 +79,7 @@ document.addEventListener("DOMContentLoaded", ()=>{
     const loginEmailInput = document.getElementById("email");
     const loginPasswordInput = document.getElementById("password");
 
+    if(loginEmailInput && loginPasswordInput && !fullnameInput){
+        const loginForm = loginEmailInput.closest("form");
+    }
+
