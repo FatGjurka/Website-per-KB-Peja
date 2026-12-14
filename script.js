@@ -133,3 +133,17 @@ document.addEventListener("DOMContentLoaded", ()=>{
         username: user.username,
         email: user.email
       };
+          if (rememberCheckbox && rememberCheckbox.checked) {
+        localStorage.setItem("kbPejaSession", JSON.stringify(sessionData));
+        sessionStorage.removeItem("kbPejaSession");
+      } else {
+        sessionStorage.setItem("kbPejaSession", JSON.stringify(sessionData));
+        localStorage.removeItem("kbPejaSession");
+      }
+
+      setAuthMessage(loginForm, `Welcome back, ${user.fullname}! Redirecting...`, false);
+      setTimeout(() => {
+        window.location.href = "index.html";
+      }, 1000);
+    });
+  }
