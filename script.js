@@ -49,6 +49,9 @@ document.addEventListener("DOMContentLoaded", ()=>{
             if (password.length < 8 || !/[A-Z]/.test(password) || !/[0-9]/.test(password)) {
                 return setAuthMessage(registerForm,"Password must be 8+ characters with at least 1 uppercase letter and 1 number.");
             }
+            if (password !== confirmPassword) {
+                return setAuthMessage(registerForm, "Passwords do not match.");
+            }
 
 
         })
