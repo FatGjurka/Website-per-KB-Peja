@@ -43,6 +43,10 @@ document.addEventListener("DOMContentLoaded", ()=>{
             if (!isValidEmail(email)) {
                 return setAuthMessage(registerForm, "Please enter a valid email address.");
             }
+            if (username && !/^[a-zA-Z0-9._-]{3,20}$/.test(username)) {
+                return setAuthMessage(registerForm, "Username must be 3–20 characters (letters, numbers, ., _, - only).");
+            }
+
 
         })
     }
