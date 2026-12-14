@@ -27,4 +27,11 @@ document.addEventListener("DOMContentLoaded", ()=>{
     if(fullnameInput && registerEmailInput && registerPasswordInput && confirmPasswordInput){
         const registerForm = fullnameInput.closest("form");
         const termsCheckBox = registerForm.querySelector('input[name="terms"]');
+
+        registerForm.addEventListener("submit", (e)=>{
+            e.preventDefault();
+
+            const fullname = fullnameInput.value.trim();
+            const email = registerEmailInput.value.trim().toLowerCase();
+        })
     }
