@@ -21,3 +21,21 @@ document.addEventListener("DOMContentLoaded",()=>{
         return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(value);
     }
 })
+if (forgotLink) {
+      forgotLink.addEventListener("click", (e) => {
+        e.preventDefault();
+        const enteredEmail = loginEmailInput.value.trim().toLowerCase();
+        if (!enteredEmail) {
+          return setAuthMessage(loginForm, "Enter your email above first to check your account.");
+        }
+        const users = JSON.parse(localStorage.getItem("kbPejaUsers")) || [];
+        const exists = users.some((u) => u.email === enteredEmail);
+        setAuthMessage(
+          loginForm,
+          exists
+            ? "Account found. Password reset links require a backend server; register again if testing locally."
+            : "No local account found with that email.",
+          !exists
+        );
+      });
+    }
